@@ -5,7 +5,7 @@
 [![Gmail Badge](https://img.shields.io/badge/-carlopdeleon@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:carlopdeleon@gmail.com)](mailto:carlopdeleon@gmail.com)
 
 
-- 🔭 I’m currently working a Palantir Foundry project. 
+- 🔭 I’m currently working on a Palantir Foundry project. 
 - 👯 I’m looking to collaborate with anyone who wants to turn their interesting ideas into projects. 
 
 
